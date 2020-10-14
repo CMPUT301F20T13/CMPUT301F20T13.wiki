@@ -1,10 +1,3 @@
-|**Title**||
-|--|--|
-|Description|Description|
-|Story Points|Effort|
-|Risk Level|TODO|
-|Rationale|TODO|
-
 |**Product Backlog**||
 |--|--|
 |Description|Form the initial partial user stories into a backlog of the product's requirements. For each user story, complete its rationale, its estimated size in story points, and risk level (i.e., low, medium, or high). These requirements will likely evolve and should be maintained up-to-date throughout the project. Make sure they are numbered for easy reference.|
@@ -77,9 +70,7 @@
 
 |**US 07.01.01**||
 |--|--|
-|Description|As a borrower,
-I want to hand over a book I borrowed by scanning the book ISBN code to denote
-the book as available.|
+|Description|As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.|
 |Story Points|0|
 |Risk Level|TODO|
 |Rationale|TODO|
@@ -184,8 +175,7 @@ the book as available.|
 
 |**US 08.01.01**||
 |--|--|
-|Description|As an owner, I
-want to optionally attach a photograph to a book of mine.Risk Level = Low|
+|Description|As an owner, I want to optionally attach a photograph to a book of mine.Risk Level = Low|
 |Story Points|8|
 |Risk Level|TODO|
 |Rationale|TODO|
@@ -213,33 +203,28 @@ want to optionally attach a photograph to a book of mine.Risk Level = Low|
 
 |**US 08.02.01**||
 |--|--|
-|Description|As an owner, I
-want to delete any attached photograph for a book of mine.Risk Level = Low|
+|Description|As an owner, I want to delete any attached photograph for a book of mine.Risk Level = Low|
 |Story Points|2|
 |Risk Level|TODO|
 |Rationale|TODO|
 
 |**US 08.03.01**||
 |--|--|
-|Description|As an owner or
-borrower, I want to view any attached photograph for a book.Risk Level = High|
+|Description|As an owner or borrower, I want to view any attached photograph for a book.Risk Level = High|
 |Story Points|2|
 |Risk Level|TODO|
 |Rationale|TODO|
 
 |**US 09.01.01**||
 |--|--|
-|Description|As an owner, I
-want to specify a geo location on a map of where to receive a book when I
-accept a request on the book.Risk Level = High|
+|Description|As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.Risk Level = High|
 |Story Points|13|
 |Risk Level|TODO|
 |Rationale|TODO|
 
 |**US 09.02.01**||
 |--|--|
-|Description|As a borrower,
-I want to view the geo location of where to receive a book I will be borrowing.Risk Level = High|
+|Description|As a borrower, I want to view the geo location of where to receive a book I will be borrowing.Risk Level = High|
 |Story Points|8|
 |Risk Level|TODO|
 |Rationale|TODO|
