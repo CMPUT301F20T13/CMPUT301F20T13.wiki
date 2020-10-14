@@ -189,7 +189,7 @@
 
 |**US 06.02.01**||
 |--|--|
-|Description|As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.Essentially using the same code as US 06.01.01.ASK PI what this means. When does it move from accepted to borrowed? This story or 06.01.01.&nbsp;Risk Level =&nbsp;|
+|Description|As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.<br>Essentially using the same code as US 06.01.01.ASK PI what this means. When does it move from accepted to borrowed? This story or 06.01.01.&nbsp;Risk Level =&nbsp;|
 |Story Points|0|
 |Risk Level|TODO|
 |Rationale|TODO|
