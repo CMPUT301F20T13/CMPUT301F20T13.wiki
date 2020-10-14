@@ -1,6 +1,6 @@
 |**Product Backlog**||
 |--|--|
-|Description|Form the initial partial user stories into a backlog of the product's requirements. For each user story, complete its rationale, its estimated size in story points, and risk level (i.e., low, medium, or high). These requirements will likely evolve and should be maintained up-to-date throughout the project. Make sure they are numbered for easy reference.<br>|
+|Description|Form the initial partial user stories into a backlog of the product's requirements. For each user story, complete its rationale, its estimated size in story points, and risk level (i.e., low, medium, or high). These requirements will likely evolve and should be maintained up-to-date throughout the project. Make sure they are numbered for easy reference.|
 |Story Points|5|
 |Risk Level|TODO|
 |Rationale|TODO|
@@ -21,21 +21,21 @@
 
 |**US 01.01.01**||
 |--|--|
-|Description|As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).<br><br><br>|
+|Description|As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).<br><br>|
 |Story Points|2|
 |Risk Level|Low|
 |Rationale|TODO|
 
 |**US 01.02.01**||
 |--|--|
-|Description|As an owner, I want the book description by scanning it off the book (at least the ISBN).<br>Will require Camera X and ML vision library integrations.<br><br>|
+|Description|As an owner, I want the book description by scanning it off the book (at least the ISBN).<br>Will require Camera X and ML vision library integrations.<br>|
 |Story Points|13|
 |Risk Level|High|
 |Rationale|TODO|
 
 |**US 01.03.01**||
 |--|--|
-|Description|As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed.<br><br>|
+|Description|As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed.|
 |Story Points|2|
 |Risk Level|Low|
 |Rationale|TODO|
@@ -70,7 +70,7 @@
 
 |**US 07.01.01**||
 |--|--|
-|Description|As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.<br>|
+|Description|As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.|
 |Story Points|0|
 |Risk Level|TODO|
 |Rationale|TODO|
@@ -119,14 +119,14 @@
 
 |**US 07.02.01**||
 |--|--|
-|Description|As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.<br>|
+|Description|As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.|
 |Story Points|0|
 |Risk Level|TODO|
 |Rationale|TODO|
 
 |**US 02.02.01**||
 |--|--|
-|Description|As an owner or borrower, I want to edit the contact information in my profile.<br><br><br>|
+|Description|As an owner or borrower, I want to edit the contact information in my profile.<br><br>|
 |Story Points|2|
 |Risk Level|Low|
 |Rationale|TODO|
