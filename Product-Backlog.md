@@ -157,7 +157,7 @@
 |Description|As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword.<br>On a borrowing section of the app, a user can view all books filtered by the keyword that the fill the requirements above.<br>|
 |Story Points|3|
 |Risk Level|Medium|
-|Rationale|TODO|
+|Rationale|Allows the user to search for certain books that are available, based on keywords. This will make it easier for borrowers to find the books that they wish to read.|
 
 |**US 05.04.01**||
 |--|--|
