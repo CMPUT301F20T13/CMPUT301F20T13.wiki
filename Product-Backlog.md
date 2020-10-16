@@ -199,33 +199,33 @@
 |Description|As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.<br><br>|
 |Story Points|3|
 |Risk Level|Medium|
-|Rationale|TODO|
+|Rationale|Provides the user with an overview of the books they have borrowed and allows them to keep track of their borrowed books.|
 
 |**US 08.02.01**||
 |--|--|
 |Description|As an owner, I want to delete any attached photograph for a book of mine.<br><br>|
 |Story Points|2|
 |Risk Level|Low|
-|Rationale|Allow the user to use a new photograph of their boo. Perhaps he/she is dissatisfied with the current picture or has taken a better one|
+|Rationale|Allow the user to use a new photograph of their book. Perhaps he/she is dissatisfied with the current picture or has taken a better one|
 
 |**US 08.03.01**||
 |--|--|
 |Description|As an owner or borrower, I want to view any attached photograph for a book.<br><br>|
 |Story Points|2|
 |Risk Level|High|
-|Rationale|TODO|
+|Rationale|Provides a visual representation of a book the user may wish to borrow. Allows them to check if the book is the one they wanted and check for any possible damage to the book.|
 
 |**US 09.01.01**||
 |--|--|
 |Description|As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.<br><br>|
 |Story Points|13|
 |Risk Level|High|
-|Rationale|TODO|
+|Rationale|Allows the user to set a place where he/she and the borrower can meet up to exchange a requested book with a visual representation of the location.|
 
 |**US 09.02.01**||
 |--|--|
 |Description|As a borrower, I want to view the geo location of where to receive a book I will be borrowing.<br><br>|
 |Story Points|8|
 |Risk Level|High|
-|Rationale|TODO|
+|Rationale|Allows the borrower to see where he/she can go to pick up his/her requested book with a visual representation of the location.|
 
