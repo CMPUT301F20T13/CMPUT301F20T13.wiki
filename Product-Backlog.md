@@ -206,7 +206,7 @@
 |Description|As an owner, I want to delete any attached photograph for a book of mine.<br><br>|
 |Story Points|2|
 |Risk Level|Low|
-|Rationale|TODO|
+|Rationale|Allow the user to use a new photograph of their boo. Perhaps he/she is dissatisfied with the current picture or has taken a better one|
 
 |**US 08.03.01**||
 |--|--|
