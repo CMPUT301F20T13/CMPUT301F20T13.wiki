@@ -3,21 +3,21 @@
 |Description|Form the initial partial user stories into a backlog of the product's requirements. For each user story, complete its rationale, its estimated size in story points, and risk level (i.e., low, medium, or high). These requirements will likely evolve and should be maintained up-to-date throughout the project. Make sure they are numbered for easy reference.|
 |Story Points|5|
 |Risk Level|TODO|
-|Rationale|TODO|
+|Rationale|Allows the group to divide the work into sprints and create a coherent plan and timeline for the application.|
 
 |**User Interface Mockups and Storyboard Sequences**||
 |--|--|
 |Description|Diagram the layout of your main user interface and major dialogs, with comments describing the important elements. Also, diagram storyboard sequences of using your application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input. Within the diagrams, reference the relevant requirements. Convincingly show all the requirements are covered.<br><br>Team Members:Anthony&nbsp;LukeKevin|
 |Story Points|8|
 |Risk Level|TODO|
-|Rationale|TODO|
+|Rationale|Gives both the group and the TA's a general idea of what the UI of the application to looks like. Also shows that the requirements for the project are covered.|
 
 |**UML Diagram**||
 |--|--|
 |Description|Document your initial object-oriented analysis using a UML class diagram (or diagrams), focusing on the most important anticipated classes, interfaces, and relationships. Add notes if the purpose of a class, interface, or relationship is likely not clear to an outsider. The diagram(s) will likely evolve.<br><br>Team members: Joshua, Charlie, Tina|
 |Story Points|8|
 |Risk Level|TODO|
-|Rationale|TODO|
+|Rationale|Shows a model of the software and provides a blueprint and describes the boundary, structure, and the behavior of the system and the objects within it.|
 
 |**US 01.01.01**||
 |--|--|
@@ -72,8 +72,8 @@
 |--|--|
 |Description|As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.|
 |Story Points|0|
-|Risk Level|TODO|
-|Rationale|TODO|
+|Risk Level|High|
+|Rationale|Allows the borrower to update the status of their borrowed book as available using the camera on a real-world book copy, and removing it from their borrowed book list.|
 
 |**US 01.06.01**||
 |--|--|
@@ -121,7 +121,7 @@
 |--|--|
 |Description|As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.|
 |Story Points|0|
-|Risk Level|TODO|
+|Risk Level|High|
 |Rationale|Allow the user to quickly update the status of their owned book from their personal digital library as available using the camera on a real-world book copy|
 
 |**US 02.02.01**||
@@ -185,14 +185,14 @@
 |Description|As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.<br><br>Using previously done architecture =&gt; Look in database for ISBN of the owner's book and change status to borrowed.<br>|
 |Story Points|2|
 |Risk Level|High|
-|Rationale|TODO|
+|Rationale|Allows the user to rent out one of their books by scanning the barcode with the camera, which does not change the status of the book until the borrower receives it.|
 
 |**US 06.02.01**||
 |--|--|
 |Description|As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.<br><br>Essentially using the same code as US 06.01.01.<br>ASK PI what this means. When does it move from accepted to borrowed? This story or 06.01.01.&nbsp;<br>Risk Level =&nbsp;|
 |Story Points|0|
-|Risk Level|TODO|
-|Rationale|TODO|
+|Risk Level|High|
+|Rationale|Allows a borrower to confirm that he/she has received the book by scanning the barcode with the camera, which change the status of the book to borrowed.|
 
 |**US 06.03.01**||
 |--|--|
